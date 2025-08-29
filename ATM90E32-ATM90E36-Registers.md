@@ -2,7 +2,7 @@ In order to assist developers of my IPEM and EPEM boards, I have created the bel
 
 # EPEM ATM90E32 ATM90E36 Registers
 
-As you will appreciate, this document contains a vast array of data and is equally will potentially be updated over time.
+As you will appreciate, this document contains a vast array of data and equally will potentially be updated over time.
 
 Any errors, omissions and comments welcomed
 
