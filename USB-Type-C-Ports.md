@@ -40,5 +40,3 @@ Either USB Port can also power 5V to the board.
 
  - This port maybe used at the same time as an External high voltage DC input and is protected by diodes
 
-# **Interfaces**
-
