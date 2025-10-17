@@ -46,4 +46,6 @@ The **EPEM** uses both SPI and I2C for communications.
 * GP 2
 * GP 15
 
+# GPIO Matrix
+
 ![GPIO Matrix](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/EPEM%20Pin%20Matrix.png)
