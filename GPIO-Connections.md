@@ -24,7 +24,7 @@ The **EPEM** uses both SPI and I2C for communications.
  * **DS3231SN** RTC (0x68)
 	 * INT 0 
 
-## Other
+# Other
 **RS485**
 * TXD 5
 * RXD 4
