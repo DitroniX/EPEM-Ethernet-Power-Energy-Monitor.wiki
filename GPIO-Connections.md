@@ -1,0 +1,47 @@
+The **EPEM** uses both SPI and I2C for communications.
+
+# SPI
+* MOSI 18
+* MISO 20
+* SCLK 19
+
+**Devices**
+
+**ATM90E36** Energy Monitor
+* CS 21
+* WO 1
+
+**W5500** Ethernet
+* CS 14
+
+# I2C
+ * SDA 6
+ * SCL 7
+
+**Devices**
+ * **TMP102** - Temperature Sensor (0x) 
+ * **EEPROM** - Storage (0x50) 
+ * **DS3231SN** RTC (0x68)
+	 * INT 0 
+
+## Other
+**RS485**
+* TXD 5
+* RXD 4
+* EN 23
+
+**RED LED**
+* LED 22
+
+**WS2812B RGB LED**
+* RGB 8
+
+**Tactile Button** - User Programmable Button / PGM
+* PGM 9
+
+**Analogue In - DCV**
+* ADC 3
+* 
+**Spare**
+* GP 2
+* GP 15
