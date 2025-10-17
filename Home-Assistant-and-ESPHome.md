@@ -4,7 +4,7 @@ The **EPEM** board can be easily integrated into [Home Assistant](https://www.ho
 
 Further details on the Home Assistant (ESPHome), integration will be published shortly.
 
-# Prelim Home Assistant
+## Prelim Home Assistant
 
 ![Dash](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/HA%20EPEM%20Dash%20Test.png)
 
