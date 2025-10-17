@@ -2,6 +2,10 @@ _Preliminary Information_
 
 The **EPEM** board can be easily integrated into [Home Assistant](https://www.home-assistant.io/), using [ESPHome](https://esphome.io/).  You can also use MQTT.
 
-A video and Wiki is currently being put together (as a 4th August).
+Further details on the Home Assistant (ESPHome), integration will be published shortly.
 
-Details to follow.
+# Prelim Home Assistant
+
+![Dash](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/HA%20EPEM%20Dash%20Test.png)
+
+![Values](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/HA%20EPEM%20Dash%20Value%20Examples.png)
