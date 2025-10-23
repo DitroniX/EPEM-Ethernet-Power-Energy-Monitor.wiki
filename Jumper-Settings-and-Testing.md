@@ -1,4 +1,4 @@
-## **Jumpers**
+## **Jumpers Defaults**
 
 It is important to ensure the 2mm jumpers are inserted as shown below.
 
@@ -7,5 +7,13 @@ It is important to ensure the 2mm jumpers are inserted as shown below.
 ![EPEM Board Bottom](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/EPEM%20E36%20Bottom.jpg)
 
 ## **Testing**
+
+The test setup is an EPEM board, either with, or without an OLED display plugged in.
+
+Connect three CT Clamps, Input 1-3.  Placed on a single phase. known resistive load live connection.  The test baseline is using the YHDC SCT013000 100A / 50mA
+
+My test lab setup uses 300W Resistive loads and an DAT01 Mains transformer, using the 12V AC output.
+
+The Single Phase jumpers are inserted, so the 12V AC voltage on input one, is also connected to input 2 and 3.
 
 ![EPEM Board Testing](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/EPEM%20Testing.jpg)
