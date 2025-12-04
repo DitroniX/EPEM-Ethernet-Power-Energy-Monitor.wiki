@@ -1,10 +1,25 @@
 ## **Jumpers Defaults**
 
-It is important to ensure the 2mm jumpers are inserted as shown below.
+It is important to ensure the 2mm jumpers are inserted as shown below.  The E32 and E36 variants defaults, are shown below.
+
+These settings are for:
+
+* CT Clamps
+* Single Phase
+* RS485 Termination Load Resistor Enabled
+* Power Mode Normal
+
+The default jumper settings are also highlighted on the board bottom, with a bar/line in the jumper locations.
+
+## EPEM E36
 
 ![EPEM E36 Jumpers](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/EPEM%20E36%20Jumpers.jpg)
 
 ![EPEM Board Bottom](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/EPEM%20E36%20Bottom.jpg)
+
+## EPEM E32
+
+![EPEM E32 Jumpers](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/EPEM%20E32%20Jumpers.jpg)
 
 ## **Testing**
 
