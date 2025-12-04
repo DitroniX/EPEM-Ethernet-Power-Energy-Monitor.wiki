@@ -11,6 +11,8 @@ These settings are for:
 
 The default jumper settings are also highlighted on the board bottom, with a bar/line in the jumper locations.
 
+**Note**: The OLED/I2C Interface power connections use a PCB solder jumper as shown.  If you wish to change the default (1)GND/(2)3V3/SCL/SDA order, to (1)3V3/(2)GND/SCL/SDA, then cut the tracks and solder the required pads.
+
 ## EPEM E36
 
 ![EPEM E36 Jumpers](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/EPEM%20E36%20Jumpers.jpg)
