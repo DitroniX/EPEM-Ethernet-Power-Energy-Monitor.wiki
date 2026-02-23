@@ -45,6 +45,9 @@ This is the typical house or office, where you have a single phase supply.
 
 In this 'mode' the board is able to monitor three separate circuits, all on the same phase.  An example is the house, inverter and garage.
 
+For Single phase to be correctly measured, you will need to use the [DIP Switches](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/wiki/Jumper-Settings-and-Testing).
+
+
 ### **Connections**
 
 When using single phase mode, you MUST connect/ short, inputs 1, 2, and 3 together.  This then allows the same AC main Sinewave across all inputs.
@@ -53,7 +56,7 @@ A solder pad is provided on the bottom of the board which does the same thing.  
 
 The other side of the low voltage transformer will go to the COM (common), connection.
 
-## Split (or Dual) Phase
+## Split (or Dual) Phase (SPLIT PHASE)
 
 This is a typical house or office in the USA, where two 110-115V AC supplies are brought into the premises.
 
@@ -75,6 +78,8 @@ Three phase can be:
 * Three-phase four-wire (3P4W, Y0)
 
 In this instance, three low voltage transformers will be required, once for each phase.
+
+For Three phase to be correctly measured, you will need to use the [DIP Switches](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/wiki/Jumper-Settings-and-Testing).
 
 ### **Connections**
 
