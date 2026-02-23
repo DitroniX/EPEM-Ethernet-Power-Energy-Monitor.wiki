@@ -19,14 +19,14 @@ The default jumper settings are also highlighted on the board bottom, with a bar
 
 ![EPEM Board Bottom](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/EPEM%20E36%20Bottom.jpg)
 
-SPLIT Phase
+**SPLIT Phase**
 ![EPEM E36 SPLIT Phase Jumpers](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/EPEM%20E36%20Split%20Phase%20Jumpers.png)
 
 ## EPEM E32
 
 ![EPEM E32 SPLIT Phase Jumpers](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/EPEM%20E32%20Jumpers.jpg)
 
-SPLIT Phase
+**SPLIT Phase**
 ![EPEM E32 Jumpers](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/EPEM%20E32%20Split%20Phase%20Jumpers.png)
 
 ## **Testing**
