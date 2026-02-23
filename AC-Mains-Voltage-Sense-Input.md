@@ -1,6 +1,6 @@
-The **EPEM** Ethernet Power Energy Monitor SDK boards, have been designed to be flexible and whilst providing Energy Monitoring functionality, it also has other options for experimenting.
+The **EPEM** Ethernet Power Energy Monitor SDK boards (E32 and E36), have been designed to be flexible and whilst providing Energy Monitoring functionality, it also has other options for experimenting.
 
-The boards have a four input terminal block, which allows you to provide a _low voltage_ AC 'signal' which is used by the ATM90E36 to synchronise the mains electricity sinewave and determine the flow of energy, i.e. import and export.
+The boards have a four input terminal block, which allows you to provide a _low voltage_ AC 'signal' which is used by the ATM90E32, or ATM90E36, to synchronise the mains electricity sinewave and determine the flow of energy, i.e. import and export.
 
 ![EPEM Inputs](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/DitroniX.net%20EPEM%20Ethernet%20Power%20Energy%20Monitor%20Board%20SDK%20AC-CT%20Inputs.png)
 
@@ -11,9 +11,9 @@ Most users use a Bell Transformer, such as a GreenBrook DAT01A. or TLC TC TR7.  
 
 ## Inputs
 
-These low voltage AC signal connections go to the ATM90E36 ATM_V1P, ATM_V2P and ATM_V3P inputs.
+These low voltage AC signal connections go to the ATM90E32, or ATM90E36 ATM_V1P, ATM_V2P and ATM_V3P inputs.
 
-The AC inputs are used for sensing the mains 50Hz to 60Hz sinewave and from this, the ATM90E36 can detect, along with monitoring the current AC sinewave, the direction of current flow. For example, importing energy or exporting energy.
+The AC inputs are used for sensing the mains 50Hz to 60Hz sinewave and from this, the ATM90E32 and ATM90E36 can both detect, along with monitoring the current AC sinewave, the direction of current flow. For example, importing energy or exporting energy.
 
 Connections are:
 
@@ -75,7 +75,7 @@ This is typically for commercial or industrial use, where a full three phase sup
 Three phase can be:
 
 * Three-phase three-wire (3P3W, Y or Δ)
-* Three-phase four-wire (3P4W, Y0)
+* Three-phase four-wire (3P4W, Y0) **ATM90E36 ONLY**
 
 In this instance, three low voltage transformers will be required, once for each phase.
 
@@ -87,7 +87,7 @@ When using either three-phase mode, you MUST connect a separate AC input from ea
 
 This then allows an individual 120 degree AC main Sinewave on each input, which corresponds with the separate CT clamps on each input.
 
-**Three-phase four-wire (3P4W, Y0)** 
+**Three-phase four-wire (3P4W, Y0)** **ATM90E36 ONLY**
 When measuring three-phase four-wire (3P4W, Y0) circuits, you will need to use four CT Clamps.  One on each phase and one on neutral.
 
 
