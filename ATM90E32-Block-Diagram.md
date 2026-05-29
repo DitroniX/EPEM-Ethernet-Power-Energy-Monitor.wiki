@@ -1,0 +1,1 @@
+![ATM90E32 Block Diagram](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/ATM90E32A%20Block%20Diagram.png)
