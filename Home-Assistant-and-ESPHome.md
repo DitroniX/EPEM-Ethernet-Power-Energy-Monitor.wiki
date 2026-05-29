@@ -1,10 +1,12 @@
-_Preliminary Information_
-
 The **EPEM** board can be easily integrated into [Home Assistant](https://www.home-assistant.io/), using [ESPHome](https://esphome.io/).  You can also use MQTT.
 
-Further details on the Home Assistant (ESPHome), integration will be published shortly.
+The Home Assistant repository contains additional information and guides, which should help you get the EPEM online.
 
-The second phase of this development is to add Ethernet.
+[Home Assistant Development and Integration](https://github.com/DitroniX/Home-Assistant-Dev)
+
+[Creating Your First Device in Home Assistant ‐ ESPHome](https://github.com/DitroniX/Home-Assistant-Dev/wiki/Creating-Your-First-Device-in-Home-Assistant-%E2%80%90-ESPHome)
+
+[Other Examples](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/tree/main/Code/HomeAssistant-ESPHome)
 
 ## Prelim Home Assistant
 
