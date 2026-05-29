@@ -58,6 +58,8 @@ Please see the [GitHub Code Folder for examples](https://github.com/DitroniX/EPE
 
 - [**Wiki Pages**](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/wiki).
 
+-  [**ATM90E32-Block-Diagram**](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/wiki/ATM90E32-Block-Diagram)
+
 -  [**ATM90E36-Block-Diagram**](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/wiki/ATM90E36-Block-Diagram)
 
 -  [**ATM90E32/36-Registers**](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/wiki/ATM90E32-ATM90E36-Registers)
