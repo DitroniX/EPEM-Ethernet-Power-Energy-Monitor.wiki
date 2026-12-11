@@ -2,7 +2,7 @@ The **EPEM** board can be easily integrated into [Home Assistant](https://www.ho
 
 The Home Assistant repository contains additional information and guides, which should help you get the EPEM online.
 
-[Home Assistant Development and Integration](https://github.com/DitroniX/Home-Assistant-Dev)
+[Home Assistant Development and Integration](https://ditronix.github.io/projects/home-assistant/)
 
 [Creating Your First Device in Home Assistant ‐ ESPHome](https://github.com/DitroniX/Home-Assistant-Dev/wiki/Creating-Your-First-Device-in-Home-Assistant-%E2%80%90-ESPHome)
 
