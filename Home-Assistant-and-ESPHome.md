@@ -4,7 +4,7 @@ The Home Assistant repository contains additional information and guides, which 
 
 [Home Assistant Development and Integration](https://ditronix.github.io/projects/home-assistant/)
 
-[Creating Your First Device in Home Assistant ‐ ESPHome](https://github.com/DitroniX/Home-Assistant-Dev/wiki/Creating-Your-First-Device-in-Home-Assistant-%E2%80%90-ESPHome)
+[Creating Your First Device in Home Assistant ‐ ESPHome](https://ditronix.github.io/projects/home-assistant/Creating-Your-First-Device-in-Home-Assistant-%E2%80%90-ESPHome.html)
 
 [Other Examples](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/tree/main/Code/HomeAssistant-ESPHome)
 
