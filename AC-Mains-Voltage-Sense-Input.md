@@ -45,7 +45,7 @@ This is the typical house or office, where you have a single phase supply.
 
 In this 'mode' the board is able to monitor three separate circuits, all on the same phase.  An example is the house, inverter and garage.
 
-For Single phase to be correctly measured, you will need to use the [DIP Switches](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/wiki/Jumper-Settings-and-Testing).
+For Single phase to be correctly measured, you will need to use the [DIP Switches](https://ditronix.github.io/projects/epem/Jumper-Settings-and-Testing.html).
 
 
 ### **Connections**
@@ -60,7 +60,7 @@ The other side of the low voltage transformer will go to the COM (common), conne
 
 This is a typical house or office in the USA, where two 110-115V AC supplies are brought into the premises.
 
-For split phase to be correctly measured, you will need to use the [DIP Switches](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/wiki/Jumper-Settings-and-Testing) to configure to SPLIT PHASE.  
+For split phase to be correctly measured, you will need to use the [DIP Switches](https://ditronix.github.io/projects/epem/Jumper-Settings-and-Testing.html) to configure to SPLIT PHASE.  
 
 ### **Connections**
 
@@ -79,7 +79,7 @@ Three phase can be:
 
 In this instance, three low voltage transformers will be required, once for each phase.
 
-For Three phase to be correctly measured, you will need to use the [DIP Switches](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/wiki/Jumper-Settings-and-Testing).
+For Three phase to be correctly measured, you will need to use the [DIP Switches](https://ditronix.github.io/projects/epem/Jumper-Settings-and-Testing.html).
 
 ### **Connections**
 

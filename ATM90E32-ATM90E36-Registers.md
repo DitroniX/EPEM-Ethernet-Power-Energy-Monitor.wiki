@@ -17,7 +17,7 @@ Any errors, omissions and comments welcomed
 _Use the [download raw file] to save the XLS file locally._
 
 # Updates
-- 260410 [Updated for IPEM Plus and ATM90E36](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/wiki/ATM90E36-Registers)
+- 260410 [Updated for IPEM Plus and ATM90E36](https://ditronix.github.io/projects/ipem-plus/ATM90E36-Registers.html)
 - 250823 Initial Document Upload to GitHub.
 
 
