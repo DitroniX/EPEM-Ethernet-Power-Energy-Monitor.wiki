@@ -1,8 +1,13 @@
-Configuration and setup of the **EPEM** to **Arduino IDE** is straight forward.
+Use Arduino IDE to compile and upload example sketches for **EPEM**.
 
-### Configuration
+### Install ESP32 board support
 
-The Arduino IDE does not auto detect the connected board but easily allows you to manually set the board.
+1. In Arduino IDE, open **Preferences** and add the stable Espressif package URL under **Additional Boards Manager URLs**.
+2. Open **Boards Manager**, search for **esp32**, and install **esp32 by Espressif Systems**. Choose a version that supports the chip listed under **Select the Board** below.
+
+`https://espressif.github.io/arduino-esp32/package_esp32_index.json`
+
+[Espressif installation instructions](https://docs.espressif.com/projects/arduino-esp32/en/latest/installing.html)
 
 
 ### COM Serial Port Monitor
@@ -17,13 +22,17 @@ Use the right hand Type C USB.  This is connected to the on-board UART.  The por
 
 ### Select the Board
 
-Set the BOARD to any **ESP32-C6**.  Example board options include:
+Under **Tools → Board**, choose a profile for the **ESP32-C6**. Use the profile specified by the example when it provides one. The following are starting points.
 	 
  1. Adafruit Feather ESP32-C6
  2. DFRobot Beetle ESP32-C6
 
 
-### Good to start coding
+### Verify, upload and monitor
 
-You are now ready to start flashing existing code examples, or developing your own.
+1. Connect the board with a USB data cable. Under **Tools → Port**, select the port that appears when you connect it.
+2. Open the example sketch and follow its library and configuration notes. Click **Verify** to compile, then **Upload** to flash it. Uploading replaces the application currently on the board.
+3. Open **Serial Monitor** and match its baud rate to the sketch’s `Serial.begin(...)` setting.
+
+If no port appears, try a known USB data cable and check that you are using the programming port described above. If the port is busy, close other serial monitors or terminal programs. For further checks, see [Arduino upload troubleshooting](https://support.arduino.cc/hc/en-us/articles/4403365313810-If-your-sketch-doesn-t-upload).
 
