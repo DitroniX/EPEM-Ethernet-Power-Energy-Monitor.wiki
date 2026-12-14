@@ -4,11 +4,13 @@
 
 ## Latest updates
 
+- **14 December 2026 · Wiki pages reorganised.** On the Docs site, Wiki Home comes first and the other guides are listed alphabetically. Project updates now have their own page.
+
 -   26-02-16 - EPEM ATM90E36 Boards have been very popular and another production run is in progress. In stock approximately 17th March.
 
--   25-12-20 - EPEM ATM90E32 Now available in store and eBay.
-
 ## Repository update history
+
+-   25-12-20 - EPEM ATM90E32 Now available in store and eBay.
 
 -   25-10-24 - Kickstarter rewards shipped.  Thank you all for your support.
 
