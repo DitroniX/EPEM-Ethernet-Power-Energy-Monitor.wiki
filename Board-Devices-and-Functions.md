@@ -6,7 +6,7 @@ This is the canonical device reference for **EPEM**. It explains what the main d
 
 Latest local schematic reviewed: **EPEM ESP32-C6 ATM90E36 2.2611.102 Schematic.pdf** (2 sheets).
 
-EPEM has E32 and E36 variants. The current table describes the reviewed E36 Version 2 schematic. The E32 variant uses an ATM90E32-family meter, so channel count, meter register configuration, and calibration must follow its own schematic and firmware settings. Ethernet does not imply that the board includes PoE circuitry.
+EPEM has E32 and E36 variants. Shared devices are listed below, with the metering and schematic differences identified in the variant table. Channel count, meter register configuration, and calibration must follow the assembled variant. Ethernet does not imply that the board includes PoE circuitry.
 
 The fitted components, selected jumpers, and board revision determine the available functions. Optional expansion devices are not automatically fitted.
 
