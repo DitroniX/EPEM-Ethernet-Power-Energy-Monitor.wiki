@@ -1,5 +1,25 @@
 # Board devices and functions
 
+<!-- board-diagram:start -->
+## Graphical board overview
+
+[Board devices and interfaces diagram](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/wiki/Board-Devices-and-Interfaces-Diagram) · [Board devices and functions](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/wiki/Board-Devices-and-Functions)
+
+### EPEM E36
+
+<a href="https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Diagrams/epem-Board-Devices-and-Interfaces-2.2611.102-r2.pdf" target="_blank" rel="noopener noreferrer">Printable PDF — EPEM E36 — A3 landscape</a>
+
+<a href="https://raw.githubusercontent.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/main/Datasheets%20and%20Information/Diagrams/epem-Board-Devices-and-Interfaces-2.2611.102-r2.png" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/main/Datasheets%20and%20Information/Diagrams/epem-Board-Devices-and-Interfaces-2.2611.102-r2.png" alt="EPEM E36 board devices and interfaces diagram" /></a>
+
+### EPEM E32
+
+<a href="https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Diagrams/epem-e32-Board-Devices-and-Interfaces-1.2605.105-r2.pdf" target="_blank" rel="noopener noreferrer">Printable PDF — EPEM E32 — A3 landscape</a>
+
+<a href="https://raw.githubusercontent.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/main/Datasheets%20and%20Information/Diagrams/epem-e32-Board-Devices-and-Interfaces-1.2605.105-r2.png" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/main/Datasheets%20and%20Information/Diagrams/epem-e32-Board-Devices-and-Interfaces-1.2605.105-r2.png" alt="EPEM E32 board devices and interfaces diagram" /></a>
+
+Click a diagram to open the full-size image in a new tab. The diagram page also provides vector artwork and the schematic-to-diagram coverage detail.
+<!-- board-diagram:end -->
+
 This is the canonical device reference for **EPEM**. It explains what the main devices do and how firmware communicates with them. Code READMEs link here rather than maintaining another copy of the inventory.
 
 ## Hardware source and revision
@@ -28,7 +48,7 @@ The fitted components, selected jumpers, and board revision determine the availa
 
 | Variant | Latest schematic reviewed | Metering difference |
 | --- | --- | --- |
-| E32 | EPEM ESP32-C6 ATM90E32 1.2509.104 Schematic.pdf | ATM90E32-family meter; three phase-current inputs |
+| E32 | Latest diagram source: EPEM ESP32-C6 ATM90E32 1.2605.105.sch; existing published PDF: 1.2509.104 | ATM90E32-family meter; three phase-current inputs |
 | E36 Version 2 | EPEM ESP32-C6 ATM90E36 2.2611.102 Schematic.pdf | ATM90E36A; three phase-current inputs plus neutral |
 
 The E32 and E36 schematics each show ESP32-C6, W5500 Ethernet, TMP102, a DS3231 clock, EEPROM, and RS-485. Their firmware meter selection and pin configuration must match the assembled variant.

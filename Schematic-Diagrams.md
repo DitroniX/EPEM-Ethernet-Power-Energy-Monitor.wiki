@@ -1,0 +1,34 @@
+# Schematic diagrams
+
+<!-- board-diagram:start -->
+## Graphical board overview
+
+[Board devices and interfaces diagram](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/wiki/Board-Devices-and-Interfaces-Diagram) · [Board devices and functions](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/wiki/Board-Devices-and-Functions)
+
+### EPEM E36
+
+<a href="https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Diagrams/epem-Board-Devices-and-Interfaces-2.2611.102-r2.pdf" target="_blank" rel="noopener noreferrer">Printable PDF — EPEM E36 — A3 landscape</a>
+
+<a href="https://raw.githubusercontent.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/main/Datasheets%20and%20Information/Diagrams/epem-Board-Devices-and-Interfaces-2.2611.102-r2.png" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/main/Datasheets%20and%20Information/Diagrams/epem-Board-Devices-and-Interfaces-2.2611.102-r2.png" alt="EPEM E36 board devices and interfaces diagram" /></a>
+
+### EPEM E32
+
+<a href="https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Diagrams/epem-e32-Board-Devices-and-Interfaces-1.2605.105-r2.pdf" target="_blank" rel="noopener noreferrer">Printable PDF — EPEM E32 — A3 landscape</a>
+
+<a href="https://raw.githubusercontent.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/main/Datasheets%20and%20Information/Diagrams/epem-e32-Board-Devices-and-Interfaces-1.2605.105-r2.png" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/main/Datasheets%20and%20Information/Diagrams/epem-e32-Board-Devices-and-Interfaces-1.2605.105-r2.png" alt="EPEM E32 board devices and interfaces diagram" /></a>
+
+Click a diagram to open the full-size image in a new tab. The diagram page also provides vector artwork and the schematic-to-diagram coverage detail.
+<!-- board-diagram:end -->
+
+
+## Published schematic files
+
+- [EPEM ESP32-C6 ATM90E32 1.2509.104 Schematic.pdf](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/EPEM%20ESP32-C6%20ATM90E32%201.2509.104%20Schematic.pdf)
+- [EPEM ESP32-C6 ATM90E36 1.2509.103 Schematic.pdf](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/EPEM%20ESP32-C6%20ATM90E36%201.2509.103%20Schematic.pdf)
+
+
+<!-- reviewed-schematic-pdfs:start -->
+## Reviewed schematic PDF downloads
+
+- [EPEM E36 — 2.2611.102](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/EPEM%20ESP32-C6%20ATM90E36%202.2611.102%20Schematic.pdf)
+<!-- reviewed-schematic-pdfs:end -->
