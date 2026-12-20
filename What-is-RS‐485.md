@@ -34,3 +34,6 @@ When a signal is sent down a cable there will be a reflection voltage which retu
 
 The **EPEM** has a [RS-485 Interface](https://ditronix.github.io/projects/epem/RS%E2%80%90485.html) included, in order to allow easy interfacing to a wide range of products, both within Consumer Electronics, Industry, Farming, Manufacturing and Energy Monitoring Systems.
 
+## Related board reference
+
+[Board devices and functions](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/wiki/Board-Devices-and-Functions) connects the devices with their purpose, interfaces, and firmware references.
