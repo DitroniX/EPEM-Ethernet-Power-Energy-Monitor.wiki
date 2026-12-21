@@ -57,9 +57,9 @@ The E32 and E36 schematics each show ESP32-C6, W5500 Ethernet, TMP102, a DS3231 
 
 - [GPIO Connections](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/wiki/GPIO-Connections)
 - [GPIO Matrix](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/wiki/GPIO-Matrix)
-- [RS‐485](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/wiki/RS%E2%80%90485)
+- [RS-485](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/wiki/RS-485)
 - [TMP102 Temperature Sensor](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/wiki/TMP102-Temperature-Sensor)
-- [What is RS‐485](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/wiki/What-is-RS%E2%80%90485)
+- [What is RS-485](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/wiki/What-is-RS-485)
 
 ## Firmware and libraries
 
