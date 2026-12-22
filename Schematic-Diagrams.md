@@ -30,4 +30,3 @@ The colour PDF helps distinguish signals and connections when viewing the schema
 | E36 — 2.2611.102 | [Colour](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Documents/Schematics/EPEM%20ESP32-C6%20ATM90E36%202.2611.102%20Schematic.pdf) | Not Available |
 | E36 — 1.2509.103 | [Colour](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Documents/Schematics/EPEM%20ESP32-C6%20ATM90E36%201.2509.103%20Schematic.pdf) | Not Available |
 | E32 — 1.2509.104 | [Colour](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Documents/Schematics/EPEM%20ESP32-C6%20ATM90E32%201.2509.104%20Schematic.pdf) | Not Available |
-
