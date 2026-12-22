@@ -6,7 +6,7 @@ PlatformIO Framework for the ESP32-C6 can now support either Arduino, or ESPIDF,
 
 _Many thanks to Jason, and the pioarduino team, for all this background work to achieve this._
 
-If you have already compiled previous ESP32-C6 code, then you can simply jump to [Final Configuration](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/wiki/_new#final-configuration)
+If you have already compiled previous ESP32-C6 code, then you can simply jump to [Final Configuration](#final-configuration)
 
 ## Simple Changes to platformio.ini
 

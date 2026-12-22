@@ -2,7 +2,7 @@ The **EPEM** Ethernet Power Energy Monitor SDK boards (E32 and E36), have been d
 
 The boards have a four input terminal block, which allows you to provide a _low voltage_ AC 'signal' which is used by the ATM90E32, or ATM90E36, to synchronise the mains electricity sinewave and determine the flow of energy, i.e. import and export.
 
-![EPEM Inputs](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/DitroniX.net%20EPEM%20Ethernet%20Power%20Energy%20Monitor%20Board%20SDK%20AC-CT%20Inputs.png)
+![EPEM Inputs](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Images/DitroniX.net%20EPEM%20Ethernet%20Power%20Energy%20Monitor%20Board%20SDK%20AC-CT%20Inputs.png)
 
 
 A low voltage AC signal (8 to 12V AC RMS), is typically provided, for safety reasons, via SELV mains transformer.  
@@ -37,9 +37,9 @@ See [AC Mains Voltage Transformers](AC-Mains-Voltage-Transformers) for transform
 
 #### Transformer connection diagram
 
-![Transformer Connections](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/EPEM%20AC%20Input.png)
+![Transformer Connections](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Documents/Diagrams/EPEM%20AC%20Input.png)
 
-[Transformer Connections PDF](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/EPEM%20AC%20Input.pdf)
+[Transformer Connections PDF](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Documents/Diagrams/EPEM%20AC%20Input.pdf)
 
 ##  Single Phase
 

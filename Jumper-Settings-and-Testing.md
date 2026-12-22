@@ -15,19 +15,19 @@ The default jumper settings are also highlighted on the board bottom, with a bar
 
 ## EPEM E36
 
-![EPEM E36 Jumpers](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/EPEM%20E36%20Jumpers.jpg)
+![EPEM E36 Jumpers](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Documents/Jumpers/EPEM%20E36%20Jumpers.jpg)
 
-![EPEM Board Bottom](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/EPEM%20E36%20Bottom.jpg)
+![EPEM Board Bottom](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Images/EPEM%20E36%20Bottom.jpg)
 
 **SPLIT Phase**
-![EPEM E36 SPLIT Phase Jumpers](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/EPEM%20E36%20Split%20Phase%20Jumpers.png)
+![EPEM E36 SPLIT Phase Jumpers](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Documents/Jumpers/EPEM%20E36%20Split%20Phase%20Jumpers.png)
 
 ## EPEM E32
 
-![EPEM E32 SPLIT Phase Jumpers](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/EPEM%20E32%20Jumpers.jpg)
+![EPEM E32 SPLIT Phase Jumpers](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Documents/Jumpers/EPEM%20E32%20Jumpers.jpg)
 
 **SPLIT Phase**
-![EPEM E32 Jumpers](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/EPEM%20E32%20Split%20Phase%20Jumpers.png)
+![EPEM E32 Jumpers](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Documents/Jumpers/EPEM%20E32%20Split%20Phase%20Jumpers.png)
 
 ## **Testing**
 
@@ -39,4 +39,4 @@ My test lab setup uses 300W Resistive loads and an DAT01 Mains transformer, usin
 
 The Single Phase jumpers are inserted, so the 12V AC voltage on input one, is also connected to input 2 and 3.
 
-![EPEM Board Testing](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/EPEM%20Testing.jpg)
+![EPEM Board Testing](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Images/EPEM%20Testing.jpg)

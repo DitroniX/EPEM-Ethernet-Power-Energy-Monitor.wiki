@@ -1,6 +1,6 @@
 EPEM E36 and E32 monitors AC current on supported channels using an external sensor. Use the sensor and current-input settings for your board revision.
 
-![EPEM - Current Monitoring](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/EPEM%20-%20Current%20Monitoring.png)
+![EPEM - Current Monitoring](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Documents/Diagrams/EPEM%20-%20Current%20Monitoring.png)
 
 ## Current Measurement and Cables
 

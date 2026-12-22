@@ -12,7 +12,7 @@ As you will appreciate, this document contains a vast array of data and equally 
 
 Any errors, omissions and comments welcomed
 
-[XLS](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/EPEM%20ATM90E32%20ATM90E36%20Registers.xlsx)
+[XLS](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Documents/Registers/EPEM%20ATM90E32%20ATM90E36%20Registers.xlsx)
 
 _Use the [download raw file] to save the XLS file locally._
 

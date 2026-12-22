@@ -10,6 +10,6 @@ The Home Assistant repository contains additional information and guides, which 
 
 ## Prelim Home Assistant
 
-![Dash](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/HA%20EPEM%20Dash%20Test.png)
+![Dash](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Images/HA%20EPEM%20Dash%20Test.png)
 
-![Values](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/HA%20EPEM%20Dash%20Value%20Examples.png)
+![Values](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/blob/main/Images/HA%20EPEM%20Dash%20Value%20Examples.png)
